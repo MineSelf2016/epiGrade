@@ -1,0 +1,29 @@
+{
+  "files": {
+    "code/configs/r1_xc_tuning_frozen.json": "051d08cffb7ce140b954b4fef5ea8b1cecd1c4bf0ad0da9ac5af20938ce0b7b4",
+    "code/configs/fused.yaml": "482e79641724f1380e891e89bfc208a60e7cc94ff5730e2f541c08cd7ee2ec39",
+    "code/configs/r1_xc_tuning/v0_published.yaml": "aebfe60c86d9eb0c5c2b70b959219c973c79385c56839545d96aad0673f246c2",
+    "code/configs/r1_xc_tuning/v1_querystd.yaml": "41b41c96758339ca299bf2410fc8443e53f5b8f01cc2d383e0b5ead3b668b9f7",
+    "code/configs/r1_xc_tuning/v2_members10.yaml": "3cfcbbb2399b20a35174980e2f968b1043518c36c8de2f502369e20c76f942f3",
+    "code/configs/r1_xc_tuning/v3_dropout040.yaml": "d23bdefe7fff12588380df4141ec032f5d886245402fe04f4253224c259526dd",
+    "code/configs/r1_xc_tuning/v4_genes2x.yaml": "93a902e2e9ce8e46cb4a12e02ad20d4b284f76c780d8d8a29e076d7dbdc8f098",
+    "code/configs/r1_xc_tuning/v5_querystd_members10.yaml": "1ed7e6c4255fef8c78f5f58208ba063e271561a729222bc746d35d88ae7cb4b4",
+    "code/experiments/run_cross_cohort_epigrade.py": "78b963c3c07dd63d04af37f1cb9c5f781ad5daa3c935913a7d4d4ccf67a195fb",
+    "code/epigrade/__init__.py": "a37850d3d6f26e2ade06e0da0b4749dbebc616d9034f6cdf862bbe7b7447735d",
+    "code/epigrade/aligner.py": "4653d1edfef3b9d2d6f968647a1d6f2febc388ff912247d7b679c0ad854b6e87",
+    "code/epigrade/baselines.py": "c696c8505b0951381d0681960964e9255cd58abb6c37efd23be8fc3970e78e5c",
+    "code/epigrade/config.py": "271a4e6a15c63bd3fdb719df0a95a8eff423c37dc5ac44af29c13b005a5ae26b",
+    "code/epigrade/consensus.py": "29a0b9febfb8d7f940e8df48da2f80d4b6ce9bf39019602d2318ed04b58de681",
+    "code/epigrade/corrector.py": "e31b22c4f6ead10ce6413a86a3f4188caecc7cb06c433edba43ad6e9333208c4",
+    "code/epigrade/data.py": "2f11a4f727c7599b9001413ce62baa968af114ffb5a3b7c7ccbfd07ef247bc14",
+    "code/epigrade/external.py": "40fc671d3dff7514239619b3e58aff19922996063d698d21d4d344617a9bb1e4",
+    "code/epigrade/fusion.py": "8d98c6550048318f5d6121eeccdf3d8b2305082c5f17d24a05621e77f36c6f02",
+    "code/epigrade/gating.py": "3e186e016103f822ea7cf229bd654192dc8d6918e0c68357c955d37e827894f8",
+    "code/epigrade/metrics.py": "0392a28c90fc5cdae81fb430b49f67eb8ecd177e61463dd9df906f6b2420e57b",
+    "code/epigrade/objectives.py": "8ab85b51eb6b439a60556ca36acda4bdf794dae8e8cdc23abe6b2272cd52fc1a",
+    "code/epigrade/panels.py": "7c6d7cb5b6fa4fc491afc2461cde55d9201ac7615dabe2720a2f82497c329d2d",
+    "code/epigrade/reliability.py": "2aa9717bedaa12d4fe3bb10fa4f2b9dd479109f92cc7dc7d3fddf173d389ca75",
+    "code/epigrade/stats.py": "991fdadb8d7e5fa811a75b0f8d02bc7316f61fdbf73723634929210fafd12c5e",
+    "code/epigrade/training.py": "3772c15fb03f06142ccac954be677cc8e4715ad426ebaebf3c45545ea586c44b"
+  }
+}
