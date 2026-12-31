@@ -1,0 +1,12 @@
+gse3p_3p PBMC3P bonemarrow BM 80000 0 capped - results_fused/xc_PBMC3P_to_BM results_fused/r1/xc_scipenn/PBMC3P_to_BM_s0_capped
+gse3p_3p PBMC3P covid_pbmc COVID 80000 0 capped results_fused/xc_PBMC3P_to_COVID/harmonisation.json results_fused/xc_PBMC3P_to_COVID results_fused/r1/xc_scipenn/PBMC3P_to_COVID28_s0_capped
+eccite_5p PBMC5P covid_pbmc COVID 0 0 capped - results_fused/xc_PBMC5P_to_COVID results_fused/r1/xc_scipenn/PBMC5P_to_COVID_s0_capped
+gse3p_3p PBMC3P bonemarrow BM 80000 100 capped - results_fused/xc_PBMC3P_to_BM results_fused/r1/xc_scipenn/PBMC3P_to_BM_s100_capped
+gse3p_3p PBMC3P covid_pbmc COVID 80000 100 capped results_fused/xc_PBMC3P_to_COVID/harmonisation.json results_fused/xc_PBMC3P_to_COVID results_fused/r1/xc_scipenn/PBMC3P_to_COVID28_s100_capped
+eccite_5p PBMC5P covid_pbmc COVID 0 100 capped - results_fused/xc_PBMC5P_to_COVID results_fused/r1/xc_scipenn/PBMC5P_to_COVID_s100_capped
+gse3p_3p PBMC3P bonemarrow BM 80000 200 capped - results_fused/xc_PBMC3P_to_BM results_fused/r1/xc_scipenn/PBMC3P_to_BM_s200_capped
+gse3p_3p PBMC3P covid_pbmc COVID 80000 200 capped results_fused/xc_PBMC3P_to_COVID/harmonisation.json results_fused/xc_PBMC3P_to_COVID results_fused/r1/xc_scipenn/PBMC3P_to_COVID28_s200_capped
+eccite_5p PBMC5P covid_pbmc COVID 0 200 capped - results_fused/xc_PBMC5P_to_COVID results_fused/r1/xc_scipenn/PBMC5P_to_COVID_s200_capped
+gse3p_3p PBMC3P bonemarrow BM 80000 0 all - results_fused/xc_PBMC3P_to_BM results_fused/r1/xc_scipenn/PBMC3P_to_BM_s0_all
+gse3p_3p PBMC3P covid_pbmc COVID 80000 0 all results_fused/xc_PBMC3P_to_COVID/harmonisation.json results_fused/xc_PBMC3P_to_COVID results_fused/r1/xc_scipenn/PBMC3P_to_COVID28_s0_all
+eccite_5p PBMC5P covid_pbmc COVID 0 0 all - results_fused/xc_PBMC5P_to_COVID results_fused/r1/xc_scipenn/PBMC5P_to_COVID_s0_all

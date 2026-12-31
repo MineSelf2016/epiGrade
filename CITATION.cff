@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the accompanying paper."
+title: "epiGrade: Grading surface-protein imputation from single-cell transcriptomes"
+type: software
+version: 1.0.0
+license: MIT
+repository-code: "https://github.com/MineSelf2016/epiGrade"
+keywords:
+  - CITE-seq
+  - surface protein imputation
+  - reference mapping
+  - predictive reliability
+  - single-cell multi-omics
+  - cross-cohort generalisation
+authors:
+  - family-names: Qi
+    given-names: Cong
+    affiliation: "New Jersey Institute of Technology"
+preferred-citation:
+  type: article
+  title: "epiGrade: Grading surface-protein imputation from single-cell transcriptomes"
+  authors:
+    - family-names: Qi
+      given-names: Cong
+    - family-names: Wei
+      given-names: Zhi
+  journal: "Bioinformatics"
+  year: 2026

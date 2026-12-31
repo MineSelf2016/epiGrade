@@ -1,0 +1,18 @@
+{
+  "source": "R1-M6: thresholds and method set fixed before the analysis was run",
+  "primary_level": "celltype_l1",
+  "supplementary_level": "celltype_l2",
+  "min_cells": 200,
+  "min_sd": 0.1,
+  "min_detected": 0.05,
+  "scale_for_thresholds": "library-log normalised measured protein (the evaluation target)",
+  "primary_unit": "held-out donor x cell type: per-protein PCC across the cells of that unit, then equal-weight mean over donors",
+  "sensitivity_unit": "cell type pooled across held-out donors; library-log-scale methods only (sciPENN excluded)",
+  "prereg_methods": [
+    "epiGrade",
+    "sciPENN",
+    "Seurat",
+    "kNN-PCA",
+    "retrieval prior"
+  ]
+}

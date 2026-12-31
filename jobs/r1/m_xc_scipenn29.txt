@@ -1,0 +1,4 @@
+gse3p_3p PBMC3P covid_pbmc COVID 80000 0 capped - results_fused/r1/xc29_PBMC3P_to_COVID results_fused/r1/xc_scipenn/PBMC3P_to_COVID29_s0_capped
+gse3p_3p PBMC3P covid_pbmc COVID 80000 100 capped - results_fused/r1/xc29_PBMC3P_to_COVID results_fused/r1/xc_scipenn/PBMC3P_to_COVID29_s100_capped
+gse3p_3p PBMC3P covid_pbmc COVID 80000 200 capped - results_fused/r1/xc29_PBMC3P_to_COVID results_fused/r1/xc_scipenn/PBMC3P_to_COVID29_s200_capped
+gse3p_3p PBMC3P covid_pbmc COVID 80000 0 all - results_fused/r1/xc29_PBMC3P_to_COVID results_fused/r1/xc_scipenn/PBMC3P_to_COVID29_s0_all

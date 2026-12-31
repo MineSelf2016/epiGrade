@@ -1,0 +1,103 @@
+{
+  "name": "Cross-study configuration sweep of epiGrade",
+  "status": "exploratory; protocol fixed before the runs",
+  "transfers": {
+    "BM": {
+      "atlas": "gse3p_3p",
+      "atlas_name": "PBMC3P",
+      "query": "bonemarrow",
+      "query_name": "BM",
+      "atlas_subsample": 80000,
+      "n_proteins": 24,
+      "published_run": "results_fused/xc_PBMC3P_to_BM"
+    },
+    "COVID29": {
+      "atlas": "gse3p_3p",
+      "atlas_name": "PBMC3P",
+      "query": "covid_pbmc",
+      "query_name": "COVID",
+      "atlas_subsample": 80000,
+      "n_proteins": 29,
+      "published_run": "results_fused/r1/xc29_PBMC3P_to_COVID"
+    },
+    "P5COVID": {
+      "atlas": "eccite_5p",
+      "atlas_name": "PBMC5P",
+      "query": "covid_pbmc",
+      "query_name": "COVID",
+      "atlas_subsample": 0,
+      "n_proteins": 21,
+      "published_run": "results_fused/xc_PBMC5P_to_COVID"
+    }
+  },
+  "data_seed": 42,
+  "variants": {
+    "v0_published": {
+      "overrides": {},
+      "train_seeds": [
+        42,
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    "v1_querystd": {
+      "overrides": {
+        "fusion.query_gene_standardisation": true
+      },
+      "train_seeds": [
+        42,
+        1,
+        2
+      ]
+    },
+    "v2_members10": {
+      "overrides": {
+        "fusion.members": 10
+      },
+      "train_seeds": [
+        42,
+        1,
+        2
+      ]
+    },
+    "v3_dropout040": {
+      "overrides": {
+        "fusion.dropout": 0.4
+      },
+      "train_seeds": [
+        42,
+        1,
+        2
+      ]
+    },
+    "v4_genes2x": {
+      "overrides": {
+        "preprocessing.genes_per_protein": 200,
+        "preprocessing.gene_cap": 2000
+      },
+      "train_seeds": [
+        42,
+        1,
+        2
+      ]
+    },
+    "v5_querystd_members10": {
+      "overrides": {
+        "fusion.query_gene_standardisation": true,
+        "fusion.members": 10
+      },
+      "train_seeds": [
+        42,
+        1,
+        2
+      ]
+    }
+  },
+  "reproduction_control": {
+    "variant": "v0_published",
+    "train_seed": 42,
+    "max_abs_difference_pcc_p": 0.002
+  }
+}

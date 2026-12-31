@@ -1,0 +1,29 @@
+{
+  "title": "epiGrade: Grading surface-protein imputation from single-cell transcriptomes",
+  "upload_type": "software",
+  "description": "<p>Code for the paper \"epiGrade: Grading surface-protein imputation from single-cell transcriptomes\": the Python package, the Slurm jobs and the analysis scripts behind its tables and figures. Processed data and run outputs are on Figshare (doi:10.6084/m9.figshare.34332525).</p>",
+  "version": "1.0.0",
+  "license": "MIT",
+  "access_right": "open",
+  "creators": [
+    {
+      "name": "Qi, Cong",
+      "affiliation": "New Jersey Institute of Technology"
+    }
+  ],
+  "keywords": [
+    "CITE-seq",
+    "surface protein imputation",
+    "reference mapping",
+    "predictive reliability",
+    "single-cell multi-omics",
+    "cross-cohort generalisation"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.6084/m9.figshare.34332525",
+      "relation": "isSupplementedBy",
+      "resource_type": "dataset"
+    }
+  ]
+}
